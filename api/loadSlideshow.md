@@ -12,32 +12,32 @@ Cache-Control: no-cache
 ## 响应内容
 ```
 {
-    "data": [
-        {
-            "id": "496c39c5-57ca-4bdb-b8c6-4062ad65e0f0",
-            "imgFileName": "20160824222724-ce3834af-a6ce-4a37-9557-dbfd9a2c7e29.jpg",
-            "url": "https://www.baidu.com",
-            "order": 0
-        },
-        {
-            "id": "c2e1ad84-a0ed-4184-b51c-b013a2e5d51f",
-            "imgFileName": "20160824223704-1811607b-d928-443a-98ce-ef26f80f59a8.jpg",
-            "url": "/xxx/xxx",
-            "order": 1
-        },
-        {
-            "id": "71adce86-6647-4bd0-9078-1fa8a144f078",
-            "imgFileName": "20160824222107-21abebf8-44c1-4490-b175-8e8ea76d73d7.jpg",
-            "url": "/xxx/xxx",
-            "order": 2
-        },
-        {
-            "id": "11486c14-e0cb-4db2-a1f1-cc91eeeaa6b1",
-            "imgFileName": "20160824232211-1444038c-279b-41e2-a566-a094b647eeef.jpg",
-            "url": "/xxx/xxx",
-            "order": 3
-        }
-    ]
+  "data": [
+    {
+      "id": "e42b6e17-bb5c-4a55-bf42-3d896eaff806",
+      "imgFileName": "20160827222559-39e05622-d78c-4639-8b08-096690da6da6.jpg",
+      "url": "http://www.baidu.com",
+      "order": 0
+    },
+    {
+      "id": "10648c9d-c126-4a4d-be32-1b84b98fb01e",
+      "imgFileName": "20160827222559-c6aa7f12-6437-48bc-adc4-c64aad4b3d51.jpg",
+      "url": "http://www.sina.com.cn",
+      "order": 1
+    },
+    {
+      "id": "e708d27e-82d0-47f3-995b-592ea40e7536",
+      "imgFileName": "20160827222559-8f9257bc-f70e-4ea8-8d07-41359b6fc3f2.jpg",
+      "url": "http://github.com",
+      "order": 2
+    },
+    {
+      "id": "e41e77ba-01eb-45dc-91c0-34b2a0ccad9d",
+      "imgFileName": "20160827222559-e292c249-70b1-4fd5-8861-fcdb1800ba68.jpg",
+      "url": "http://qq.com",
+      "order": 3
+    }
+  ]
 }
 ```
 ## 响应字段说明
