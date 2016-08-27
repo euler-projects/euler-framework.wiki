@@ -1,7 +1,7 @@
 # 分页读取合作伙伴
 ## 请求地址
 ```
-GET /api/cms/findPartnerByPage?pageIndex=1&pageSize=10
+GET /cms/findPartnerByPage?pageIndex=1&pageSize=10
 ```
 ## 请求样例
 ```

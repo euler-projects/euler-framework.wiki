@@ -1,7 +1,7 @@
 # 读取所有合作伙伴
 ## 请求地址
 ```
-GET api/cms/findPartnerAll
+GET /cms/findPartnerAll
 ```
 ## 请求样例
 ```

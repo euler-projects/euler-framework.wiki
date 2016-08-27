@@ -1,7 +1,7 @@
 # 分页读取新闻
 ## 请求地址
 ```
-GET /api/cms/findNewsByPage?pageIndex=1&pageSize=10&loadText=true&enableTop=true
+GET /cms/findNewsByPage?pageIndex=1&pageSize=10&loadText=true&enableTop=true
 ```
 ## 请求样例
 ```

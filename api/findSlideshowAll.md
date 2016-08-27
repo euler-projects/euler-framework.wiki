@@ -5,7 +5,7 @@ GET /cms/findSlideshowAll
 ```
 ## 请求样例
 ```
-GET /cms/findSlideshowAll HTTP/1.1
+GET /api/cms/findSlideshowAll HTTP/1.1
 Host: eulerform.net
 Cache-Control: no-cache
 ```
