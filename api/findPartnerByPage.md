@@ -52,7 +52,7 @@ Cache-Control: no-cache
 ## 响应字段说明
 |字段名|数据类型|字段说明|
 |---|---|---|
-|id|UUID公司ID|
+|id|UUID|公司ID|
 |name|string|公司名称|
 |logoFileName|string|LOGO文件名|
 |order|int|显示顺序|

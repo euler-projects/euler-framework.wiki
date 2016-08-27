@@ -1,4 +1,4 @@
-# 首页大图获取
+# 读取首页大图
 ## 请求地址
 ```
 GET /cms/findSlideshowAll
