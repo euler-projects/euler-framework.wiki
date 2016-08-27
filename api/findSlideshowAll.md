@@ -9,6 +9,8 @@ GET /api/cms/findSlideshowAll HTTP/1.1
 Host: eulerform.net
 Cache-Control: no-cache
 ```
+## 请求参数说明
+|字段名|数据类型|字段说明|是否必填|默认值|
 ## 响应内容
 ```
 {
