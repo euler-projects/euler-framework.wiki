@@ -1,11 +1,11 @@
 # 首页大图获取
 ## 请求地址
 ```
-GET /cms/loadSlideshow
+GET /cms/findSlideshowAll
 ```
 ## 请求样例
 ```
-GET /cms/loadSlideshow HTTP/1.1
+GET /cms/findSlideshowAll HTTP/1.1
 Host: eulerform.net
 Cache-Control: no-cache
 ```
@@ -41,9 +41,9 @@ Cache-Control: no-cache
 }
 ```
 ## 响应字段说明
-|字段名|字段说明|
-|---|---|
-|id|大图ID|
-|imgFileName|大图文件名,不含文件存储目录,请调用系统基本参数接口获取文件存储目录|
-|url|大图链接|
-|order|显示顺序|
+|字段名|数据类型|字段说明|
+|---|---|---|
+|id|UUID|大图ID|
+|imgFileName|string|大图文件名|
+|url|string|大图链接|
+|order|int|显示顺序|
