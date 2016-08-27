@@ -14,7 +14,7 @@ Cache-Control: no-cache
 |---|---|---|---|---|
 |pageIndex|int|页码|必填|无|
 |pageSize|int|每页记录数|必填|无|
-|query.show|boolean|根据partaner.show字段筛选结果,不传则全部返回|选填|all|
+|query.show|boolean|true返回“是否在主页显示”为true的合作伙伴;不传此参数则全部返回|选填|无|
 ## 响应内容
 ```
 {
