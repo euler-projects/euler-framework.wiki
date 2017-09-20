@@ -15,3 +15,27 @@
 ## 核心说明
 
 * [多语言切换](i18n)
+
+## 基础页面
+
+```
+/
+|--signup 注册
+|--signin 登录
+|--signout 注销
+|--reset-password 重置密码
+|--settings 设置相关
+| |--account 账号相关
+| | |--change-password 修改密码
+|--error-{errorCode} 错误页面
+|
+|--admin/ 后台管理
+```
+
+## CMF
+
+> CMF是一个附加模块，具有基本的内容管理功能
+
+### APIs
+
+* [按类型读取图片](cmf_apis_getSlidesByType) GET cms/slide/type/{type}
