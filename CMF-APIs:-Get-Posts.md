@@ -1,8 +1,8 @@
 * [根据ID获取图文素材][] GET cms/post/{postId}
 * [获取发表过某类型图文素材的所有年份](#获取发表过某类型图文素材的所有年份) GET cms/post/type/{type}:availableYears
 * [按类型读取图文素材](#按类型读取图文素材) GET cms/post/type/{type}?year={year}&top={true|false}&max={max}
-* [按类型读取图文素材(分页模式)](#按类型读取图文素材(分页模式)) GET cms/post/type/{type}:pageMode?pageSize={pageSize}&pageIndex={pageIndex}
-* [按类型读取图文素材(瀑布流模式)](#按类型读取图文素材(瀑布流模式)) GET cms/post/type/{type}:cascadeMode
+* [按类型读取图文素材(分页模式)](#按类型读取图文素材分页模式) GET cms/post/type/{type}:pageMode?pageSize={pageSize}&pageIndex={pageIndex}
+* [按类型读取图文素材(瀑布流模式)](#按类型读取图文素材瀑布流模式) GET cms/post/type/{type}:cascadeMode?lastUpdateDate={lastUpdateDate}&max={max}
 
 ## 根据ID获取图文素材
 
@@ -139,3 +139,17 @@ GET cms/post/type/{type}:pageMode?pageSize={pageSize}&pageIndex={pageIndex}
 返回字段说明参考[根据ID获取图文素材][]
 
 [根据ID获取图文素材]: #根据id获取图文素材
+
+##按类型读取图文素材(瀑布流模式)
+
+### 接口地址
+
+```
+GET cms/post/type/{type}:cascadeMode?lastUpdateDate={lastUpdateDate}&max={max}
+```
+
+|参数名称|参数类型|参数说明|是否必填|默认值|
+|---|---|---|---|---|
+|type|string|类型|是|无|
+|lastUpdateDate|timestamps(3)|起始发布时间(不含)|是|无|
+|max|int|查询结果数量限制，取值范围[1,100]|否|20|
