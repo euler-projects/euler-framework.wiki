@@ -13,7 +13,7 @@ cms/post/{postId}
 
 ### 接口响应
 
-```
+```json
 {
     "id": "7d80d21a-574d-4de1-87e1-298879dff29c",
     "type": "judges",
@@ -61,7 +61,7 @@ GET cms/post/type/{type}:availableYears
 
 ### 接口响应
 
-```
+```json
 [
     "2013",
     "2015",
@@ -86,7 +86,7 @@ GET cms/post/type/{type}?year={year}&top={true|false}&max={max}
 
 ### 接口响应
 
-```
+```json
 [
     {
         "id": "7d80d21a-574d-4de1-87e1-298879dff29c",

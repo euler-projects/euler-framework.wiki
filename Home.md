@@ -22,6 +22,7 @@
 ```
 /
 |--signup 注册
+|--signup?t=basic 带有基本用户信息的注册页
 |--signin 登录
 |--signout 注销
 |--reset-password 重置密码
