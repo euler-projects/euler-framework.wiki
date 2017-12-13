@@ -2,7 +2,7 @@
 * [获取发表过某类型图文素材的所有年份](#获取发表过某类型图文素材的所有年份) GET cms/post/type/{type}:availableYears
 * [按类型读取图文素材](#按类型读取图文素材) GET cms/post/type/{type}?year={year}&top={true|false}&max={max}
 * [按类型读取图文素材(分页模式)](#按类型读取图文素材分页模式) GET cms/post/type/{type}:pageMode?pageSize={pageSize}&pageIndex={pageIndex}
-* [按类型读取图文素材(瀑布流模式)](#按类型读取图文素材瀑布流模式) GET cms/post/type/{type}:cascadeMode?lastUpdateDate={lastUpdateDate}&max={max}
+* [按类型读取图文素材(瀑布流模式)](#按类型读取图文素材瀑布流模式) GET cms/post/type/{type}:cascadeMode?t={oldestPublishDate}&max={max}
 
 ## 根据ID获取图文素材
 
@@ -83,7 +83,7 @@ GET cms/post/type/{type}?year={year}&top={true|false}&max={max}
 |type|string|类型|是|无|
 |year|string|图文素材发布年份, yyyy格式, 为空表示不限制年份|否|无|
 |top|boolean|只读取置顶图文素材|否|false|
-|max|int|查询结果数量限制，取值范围[1,100]|否|20|
+|max|int|查询结果数量限制, 取值范围[1,100]|否|20|
 
 ### 接口响应
 
@@ -138,18 +138,22 @@ GET cms/post/type/{type}:pageMode?pageSize={pageSize}&pageIndex={pageIndex}
 
 返回字段说明参考[根据ID获取图文素材][]
 
-[根据ID获取图文素材]: #根据id获取图文素材
+## 按类型读取图文素材(瀑布流模式)
 
-##按类型读取图文素材(瀑布流模式)
+> 按素材发布时间顺序，通过指定已获取素材中最旧一篇的发布时间和查询数量读取图文素材，适合用作瀑布流展示
 
 ### 接口地址
 
 ```
-GET cms/post/type/{type}:cascadeMode?lastUpdateDate={lastUpdateDate}&max={max}
+GET cms/post/type/{type}:cascadeMode?t={oldestPublishDate}&max={max}
 ```
 
 |参数名称|参数类型|参数说明|是否必填|默认值|
 |---|---|---|---|---|
 |type|string|类型|是|无|
-|lastUpdateDate|timestamps(3)|起始发布时间(不含)|是|无|
-|max|int|查询结果数量限制，取值范围[1,100]|否|20|
+|t|timestamps(3)|已获取素材中最旧一篇的发布时间, 为空则返回最新的素材|否|无|
+|max|int|查询结果数量限制, 取值范围[1,100]|否|20|
+
+返回字段说明参考[根据ID获取图文素材][]
+
+[根据ID获取图文素材]: #根据id获取图文素材
