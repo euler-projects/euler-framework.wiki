@@ -137,4 +137,4 @@ GET cms/post/type/{type}:pageMode?pageSize={pageSize}&pageIndex={pageIndex}
 
 返回字段说明参考[根据ID获取图文素材][]
 
-[根据ID获取图文素材]: #根据ID获取图文素材
+[根据ID获取图文素材]: #根据id获取图文素材
