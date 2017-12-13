@@ -1,9 +1,9 @@
-* [根据文章ID获取文章][] GET cms/post/{postId}
-* [获取发表过某类型文章的所有年份](#获取发表过某类型文章的所有年份) GET cms/post/type/{type}:availableYears
-* [按文章类型读取文章](#按文章类型读取文章) GET cms/post/type/{type}?year={year}&top={true|false}&max={max}
-* [按文章类型分页读取文章](#按文章类型分页读取文章) GET cms/post/type/{type}:pageMode?pageSize={pageSize}&pageIndex={pageIndex}
+* [根据图文素材ID获取图文素材][] GET cms/post/{postId}
+* [获取发表过某类型图文素材的所有年份](#获取发表过某类型图文素材的所有年份) GET cms/post/type/{type}:availableYears
+* [按类型读取图文素材](#按类型读取图文素材) GET cms/post/type/{type}?year={year}&top={true|false}&max={max}
+* [按类型分页读取图文素材](#按类型分页读取图文素材) GET cms/post/type/{type}:pageMode?pageSize={pageSize}&pageIndex={pageIndex}
 
-## 根据文章ID获取文章
+## 根据图文素材ID获取图文素材
 
 ### 接口地址
 
@@ -33,8 +33,8 @@ cms/post/{postId}
 ```
 |字段名称|字段类型|字段说明|
 |---|---|---|
-|id|string|文章ID|
-|type|string|文章类型|
+|id|string|图文素材ID|
+|type|string|类型|
 |locale|string|语言|
 |title|string|标题|
 |themePictureArchiedFileId|string|题图文件ID|
@@ -43,12 +43,12 @@ cms/post/{postId}
 |authorUsername|string|作者用户名|
 |createDate|date|创建时间|
 |updateDate|date|发布时间|
-|content|html|文章内容|
+|content|html|图文素材内容|
 |order|int|顺序|
 |top|boolean|是否置顶|
 |approved|boolean|是否审核通过|
 
-## 获取发表过某类型文章的所有年份
+## 获取发表过某类型图文素材的所有年份
 
 ### 接口地址
 
@@ -57,7 +57,7 @@ GET cms/post/type/{type}:availableYears
 ```
 |参数名称|参数类型|参数说明|是否必填|默认值|
 |---|---|---|---|---|
-|type|string|文章类型|是|无|
+|type|string|类型|是|无|
 
 ### 接口响应
 
@@ -69,7 +69,7 @@ GET cms/post/type/{type}:availableYears
 ]
 ```
 
-## 按文章类型读取文章
+## 按类型读取图文素材
 
 ### 接口地址
 
@@ -79,9 +79,9 @@ GET cms/post/type/{type}?year={year}&top={true|false}&max={max}
 
 |参数名称|参数类型|参数说明|是否必填|默认值|
 |---|---|---|---|---|
-|type|string|文章类型|是|无|
-|year|string|文章发布年份, yyyy格式, 为空表示不限制年份|否|无|
-|top|boolean|只读取置顶文章|否|false|
+|type|string|类型|是|无|
+|year|string|图文素材发布年份, yyyy格式, 为空表示不限制年份|否|无|
+|top|boolean|只读取置顶图文素材|否|false|
 |max|int|查询结果数量限制，取值范围[1,100]|否|20|
 
 ### 接口响应
@@ -120,9 +120,9 @@ GET cms/post/type/{type}?year={year}&top={true|false}&max={max}
     }
 ]
 ```
-字段说明参考[根据文章ID获取文章][]
+字段说明参考[根据图文素材ID获取图文素材][]
 
-## 按文章类型分页读取文章
+## 按类型分页读取图文素材
 
 ### 接口地址
 
@@ -135,6 +135,6 @@ GET cms/post/type/{type}:pageMode?pageSize={pageSize}&pageIndex={pageIndex}
 |pageSize|int|每页数量|是|无|
 |pageIndex|int|页码,从1开始|是|无|
 
-返回字段说明参考[根据文章ID获取文章][]
+返回字段说明参考[根据图文素材ID获取图文素材][]
 
-[根据文章ID获取文章]: #根据文章id获取文章
+[根据图文素材ID获取图文素材]: #根据图文素材id获取图文素材

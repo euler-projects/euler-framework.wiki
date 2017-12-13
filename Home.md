@@ -52,5 +52,5 @@
 
 * [CMF API 使用说明](CMF-APIs%3A-Quick-Guide)
 * [获取图片](CMF-APIs%3A-Get-Slides)
-* [获取文章](CMF-APIs%3A-Get-Posts)
+* [获取图文素材](CMF-APIs%3A-Get-Posts)
 
