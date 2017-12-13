@@ -38,6 +38,16 @@
 
 > CMF是一个附加模块，具有基本的内容管理功能
 
+### Maven
+
+```xml
+<dependency>
+    <groupId>net.eulerframework</groupId>
+    <artifactId>euler-web-cmf</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+</dependency>
+```
+
 ### APIs
 
 * [CMF API 使用说明](CMF-APIs%3A-Quick-Guide)
