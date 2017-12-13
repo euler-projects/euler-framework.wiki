@@ -1,9 +1,9 @@
-* [根据图文素材ID获取图文素材][] GET cms/post/{postId}
+* [根据ID获取图文素材][] GET cms/post/{postId}
 * [获取发表过某类型图文素材的所有年份](#获取发表过某类型图文素材的所有年份) GET cms/post/type/{type}:availableYears
 * [按类型读取图文素材](#按类型读取图文素材) GET cms/post/type/{type}?year={year}&top={true|false}&max={max}
 * [按类型分页读取图文素材](#按类型分页读取图文素材) GET cms/post/type/{type}:pageMode?pageSize={pageSize}&pageIndex={pageIndex}
 
-## 根据图文素材ID获取图文素材
+## 根据ID获取图文素材
 
 ### 接口地址
 
@@ -120,7 +120,7 @@ GET cms/post/type/{type}?year={year}&top={true|false}&max={max}
     }
 ]
 ```
-字段说明参考[根据图文素材ID获取图文素材][]
+字段说明参考[根据ID获取图文素材][]
 
 ## 按类型分页读取图文素材
 
@@ -135,6 +135,6 @@ GET cms/post/type/{type}:pageMode?pageSize={pageSize}&pageIndex={pageIndex}
 |pageSize|int|每页数量|是|无|
 |pageIndex|int|页码,从1开始|是|无|
 
-返回字段说明参考[根据图文素材ID获取图文素材][]
+返回字段说明参考[根据ID获取图文素材][]
 
-[根据图文素材ID获取图文素材]: #根据图文素材id获取图文素材
+[根据ID获取图文素材]: #根据ID获取图文素材
