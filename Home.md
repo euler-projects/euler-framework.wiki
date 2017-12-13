@@ -14,7 +14,8 @@
 
 ## 核心说明
 
-* [多语言切换](i18n)
+* [多语言切换](Core%3A-i18n)
+* [系统属性](Core%3A-System-Attribute)
 
 ## 基础页面
 
@@ -38,4 +39,7 @@
 
 ### APIs
 
-* [按类型读取图片](cmf_apis_getSlidesByType) GET cms/slide/type/{type}
+* [CMF API 使用说明](CMF-APIs%3A-Quick-Guide)
+* [获取图片](CMF-APIs%3A-Get-Slides)
+* [获取文章](CMF-APIs%3A-Get-Posts)
+

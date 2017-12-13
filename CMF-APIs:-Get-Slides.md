@@ -1,4 +1,6 @@
-## 按图片类型读取图片
+* [按图片类型获取图片](#按图片类型获取图片) GET cms/slide/type/{type}
+
+## 按图片类型获取图片
 
 ### 接口地址
 
@@ -59,4 +61,3 @@ GET cms/slide/type/{type}
 |description|string|描述|
 |content|string|内容|
 |order|int|顺序|
-
