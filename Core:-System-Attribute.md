@@ -20,6 +20,7 @@
 |__PROJECT_BUILDTIME|编译时间(UTC)|
 |__PROJECT_MODE|项目模式 ```DEVELOP,DEBUG,RC,RELEASE```|
 |__PROJECT_VERSION|项目版本号|
+|__SIGN_OUT_ACTION|用户注销Action|
 |__SITENAME|网站名称|
 |__VIDEO_DOWNLOAD_PATH|视频下载目录, 包含站点类目录, 不以```"/"```结束|
 |__USER_INFO|当前登录用户信息|
