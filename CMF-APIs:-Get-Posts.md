@@ -29,7 +29,16 @@ cms/post/{postId}
     "order": 0,
     "top": false,
     "approved": true,
-    "themePicturePath": "/demo/image/56567124-576c-4ecc-886f-6200531980da"
+    "themePicturePath": "/demo/image/56567124-576c-4ecc-886f-6200531980da",
+    "attachments": [
+        {
+            "id": "a0e845e1-b997-4316-a920-c82207139ef5",
+            "fileId": "eac7f375-d4b6-484a-8d61-f2e2b4865dbe",
+            "postId": "e19710a8-5f1b-476e-8bb0-5fdacf5f970c",
+            "fileName": "file2.doc",
+            "order": 0
+        }
+    ]
 }
 ```
 |字段名称|字段类型|字段说明|
@@ -48,6 +57,9 @@ cms/post/{postId}
 |order|int|顺序|
 |top|boolean|是否置顶|
 |approved|boolean|是否审核通过|
+|attachments.fileId|String|附件文件归档ID,可用于下载文件|
+|attachments.fileName|String|附件文件原始文件名|
+|attachments.order|int|附件顺序|
 
 ## 获取发表过某类型图文素材的所有年份
 
