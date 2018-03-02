@@ -37,8 +37,9 @@
 ## AJAXs
 
 * [使用说明](AJAXs%3A-Quick-Guide)
-* [SEC 用户注册相关](AJAXs-SEC%3A-Sign-Up)
-* [SEC 密码相关](AJAXs-SEC%3A-Password)
+* 用户相关
+    * [注册相关](AJAXs%3A-SEC-Sign-Up)
+    * [密码相关](AJAXs%3A-SEC-Password)
 
 ## CMF
 
