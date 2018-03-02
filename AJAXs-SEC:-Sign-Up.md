@@ -20,7 +20,7 @@ GET validUsername?username={username}
 
 * 用户名不合法则响应为400，响应内容为标准异常响应
 
-```
+```json
 {
     "error": "parameter_not_meet_requirement",
     "error_code": 704003,
