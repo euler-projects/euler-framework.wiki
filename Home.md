@@ -48,6 +48,12 @@
 </dependency>
 ```
 
+### AJAXs
+
+* [使用说明](AJAXs%3A-Quick-Guide)
+* [SEC 用户注册相关](AJAXs-SEC%3A-Sign-Up)
+* [SEC 密码相关](AJAXs-SEC%3A-Password)
+
 ### APIs
 
 * [CMF API 使用说明](CMF-APIs%3A-Quick-Guide)
