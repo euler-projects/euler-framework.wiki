@@ -34,6 +34,12 @@
 |--admin/ 后台管理
 ```
 
+## AJAXs
+
+* [使用说明](AJAXs%3A-Quick-Guide)
+* [SEC 用户注册相关](AJAXs-SEC%3A-Sign-Up)
+* [SEC 密码相关](AJAXs-SEC%3A-Password)
+
 ## CMF
 
 > CMF是一个附加模块，具有基本的内容管理功能
@@ -47,12 +53,6 @@
     <version>0.0.1-SNAPSHOT</version>
 </dependency>
 ```
-
-### AJAXs
-
-* [使用说明](AJAXs%3A-Quick-Guide)
-* [SEC 用户注册相关](AJAXs-SEC%3A-Sign-Up)
-* [SEC 密码相关](AJAXs-SEC%3A-Password)
 
 ### APIs
 
