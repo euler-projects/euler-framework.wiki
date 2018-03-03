@@ -8,9 +8,13 @@
 <dependency>
     <groupId>net.eulerframework</groupId>
     <artifactId>euler-web-core</artifactId>
-    <version>0.3.0</version>
+    <version>1.0.0-SNAPSHOT</version>
 </dependency>
 ```
+
+* 仓库地址:
+    * 稳定版本: 直接从Maven中央仓库下载或https://repo.eulerproject.io/repository/maven-releases/
+    * 快照版本: https://repo.eulerproject.io/repository/maven-snapshots/
 
 ## 核心说明
 
