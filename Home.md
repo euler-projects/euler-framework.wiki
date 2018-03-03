@@ -75,8 +75,8 @@
 ### 系统可用AJAX列表
 
 * 安全相关
-    * [注册相关](AJAXs-Sec-Sign-Up)
-    * [密码相关](AJAXs-Sec-Password)
+    * [注册相关](AJAXs-Security-Sign-Up)
+    * [密码相关](AJAXs-Security-Password)
 
 ## API
 
