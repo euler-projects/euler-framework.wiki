@@ -90,9 +90,9 @@
 
 ```json
 {
-    "error": "read_only_work",
-    "error_code": 2060917851,
-    "error_description": "只能修改已保存和和待修改状态的作品"
+    "error": "invalid_username_or_password",
+    "error_code": 9847213,
+    "error_description": "用户名或密码错误"
 }
 ```
 |字段名|字段说明|
