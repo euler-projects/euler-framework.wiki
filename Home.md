@@ -13,7 +13,9 @@
 ```
 
 * 仓库地址:
-    * 稳定版本: 直接从Maven中央仓库下载或https://repo.eulerproject.io/repository/maven-releases/
+    * 稳定版本: 
+        * Maven中央仓库(推荐)
+        * https://repo.eulerproject.io/repository/maven-releases/
     * 快照版本: https://repo.eulerproject.io/repository/maven-snapshots/
 
 ## 核心说明
