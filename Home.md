@@ -75,7 +75,22 @@ Ajax请求支持跨域，但需要指定```withCredentials = true```
 
 未完成
 
-#### [异常响应](APIs%3A-Error-Response)
+#### 异常响应
+
+```json
+{
+    "error": "read_only_work",
+    "error_code": 2060917851,
+    "error_description": "只能修改已保存和和待修改状态的作品"
+}
+```
+|字段名|字段说明|
+|---|---|
+|error|错误信息|
+|error_code|错误代码|
+|error_description|友好错误信息, 已国际化|
+
+### 系统可用API列表
 
 ## CMF
 
