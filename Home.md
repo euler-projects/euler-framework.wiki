@@ -55,7 +55,7 @@ Ajax请求支持跨域，但需要指定```withCredentials = true```
 ```json
 {
     "cmd": "REDIRECT",
-    "location": "http://localhost:8080/design/signin"
+    "location": "http://example.com/signin"
 }
 ```
 
