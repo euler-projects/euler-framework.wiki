@@ -67,6 +67,16 @@ Ajax请求支持跨域，但需要指定```withCredentials = true```
     * [注册相关](AJAXs%3A-SEC-Sign-Up)
     * [密码相关](AJAXs%3A-SEC-Password)
 
+## API
+
+### 使用说明
+
+#### 身份验证
+
+未完成
+
+#### [异常响应](APIs%3A-Error-Response)
+
 ## CMF
 
 > CMF是一个附加模块，具有基本的内容管理功能
