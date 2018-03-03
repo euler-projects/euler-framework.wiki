@@ -31,13 +31,39 @@
 | | |--change-password 修改密码
 |--error-{errorCode} 错误页面
 |
-|--admin/ 后台管理
+|--h/* 前端页面访问, 会按站点语言设置跳转至相应页面, 例如当为简体中文时跳转到pages/zh-cn/*
+|
+|--pages/zh-cn/* 前端页面目录, 此处的zh-cn为语言代码, 如zh-cn, en-us等
+|
+|--admin/* 后台管理
 ```
 
-## AJAXs
+## AJAX
 
-* [使用说明](AJAXs%3A-Quick-Guide)
-* 用户相关
+### 使用说明
+
+#### 身份验证
+
+Ajax请求通过携带session id进行身份认证，所以使用前必须先登录网站
+
+#### 跨域访问
+
+Ajax请求支持跨域，但需要指定```withCredentials = true```
+
+#### 未登录或session无效
+
+```json
+{
+    "cmd": "REDIRECT",
+    "location": "http://localhost:8080/design/signin"
+}
+```
+
+> HTTP Status为401,响应体中包含登录页面地址,可获取并自行跳转。
+
+### 系统可用AJAX列表
+
+* 安全相关
     * [注册相关](AJAXs%3A-SEC-Sign-Up)
     * [密码相关](AJAXs%3A-SEC-Password)
 
