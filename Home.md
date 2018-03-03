@@ -44,11 +44,11 @@
 
 #### 身份验证
 
-Ajax请求通过携带session id进行身份认证，所以使用前必须先登录网站
+> Ajax请求通过携带session id进行身份认证，所以使用前必须先登录网站
 
 #### 跨域访问
 
-Ajax请求支持跨域，但需要指定```withCredentials = true```
+> Ajax请求支持跨域，但需要指定```withCredentials = true```
 
 #### 未登录或session无效
 
@@ -58,8 +58,12 @@ Ajax请求支持跨域，但需要指定```withCredentials = true```
     "location": "http://example.com/signin"
 }
 ```
+|字段名|字段说明|
+|---|---|
+|cmd|响应指令, 此处固定为```REDIRECT```, 即页面重定向|
+|location|重定向目标地址, 此处固定为站点登录页面|
 
-> HTTP Status为401, 响应体中包含登录页面地址, 可获取并自行跳转。
+> HTTP Status为401, 对于这种情况, 前端可选择跳转到登录页面, 也可不跳转, 通过其他方式引导用户重新登录
 
 ### 系统可用AJAX列表
 
