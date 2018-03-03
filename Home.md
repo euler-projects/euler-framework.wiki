@@ -21,8 +21,8 @@
 
 ## 核心说明
 
-* [多语言切换](Core%3A-i18n)
-* [系统属性](Core%3A-System-Attribute)
+* [多语言切换](Core-i18n)
+* [系统属性](Core-System-Attribute)
 
 ## 基础页面
 
@@ -75,8 +75,8 @@
 ### 系统可用AJAX列表
 
 * 安全相关
-    * [注册相关](AJAXs%3A-SEC-Sign-Up)
-    * [密码相关](AJAXs%3A-SEC-Password)
+    * [注册相关](AJAXs-Sec-Sign-Up)
+    * [密码相关](AJAXs-Sec-Password)
 
 ## API
 
@@ -123,7 +123,7 @@
 
 ### APIs
 
-* [CMF API 使用说明](CMF-APIs%3A-Quick-Guide)
-* [获取图片](CMF-APIs%3A-Get-Slides)
-* [获取图文素材](CMF-APIs%3A-Get-Posts)
+* [CMF API 使用说明](CMF-APIs-Quick-Guide)
+* [获取图片](CMF-APIs-Get-Slides)
+* [获取图文素材](CMF-APIs-Get-Posts)
 
