@@ -59,7 +59,7 @@ Ajax请求支持跨域，但需要指定```withCredentials = true```
 }
 ```
 
-> HTTP Status为401,响应体中包含登录页面地址,可获取并自行跳转。
+> HTTP Status为401, 响应体中包含登录页面地址, 可获取并自行跳转。
 
 ### 系统可用AJAX列表
 
@@ -73,7 +73,7 @@ Ajax请求支持跨域，但需要指定```withCredentials = true```
 
 #### 身份验证
 
-未完成
+> 未完成
 
 #### 异常响应
 
@@ -90,7 +90,11 @@ Ajax请求支持跨域，但需要指定```withCredentials = true```
 |error_code|错误代码|
 |error_description|友好错误信息, 已国际化|
 
+> HTTP Status会根据实际情况生成, 如请求参数格式错误为400, 未知的服务器内部异常为500
+
 ### 系统可用API列表
+
+> 暂无
 
 ## CMF
 
