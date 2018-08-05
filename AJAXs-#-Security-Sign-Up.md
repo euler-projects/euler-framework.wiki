@@ -13,11 +13,12 @@ POST signup
 ```
 |参数名称|数据类型|参数说明|是否必填|默认值|
 |---|---|---|---|---|
-|username|string|用户名|是|无|
+|username|string|用户名|否|无|
 |email|string|邮箱|否|无|
 |mobile|string|手机号|否|无|
 |password|string|密码|是|无|
 
+> * 用户名, 邮箱, 手机号至少需要填写一个, 当不填写用户名时, 系统会随机生成一个用户名
 > * 本接口还可以传递附加数据, 以额外的参数给出即可, 传递附加数据需自行实现可以处理传递数据的```EulerUserExtraDataProcessor```, 详细可参考JavaDoc.
 > * 本接口可以使用```application/json```格式传递复杂数据, 使用该格式时, 上表中的参数作为json的一级属性传递
 >
