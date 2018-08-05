@@ -20,6 +20,17 @@ POST signup
 
 > * 本接口还可以传递附加数据, 以额外的参数给出即可, 传递附加数据需自行实现可以处理传递数据的```EulerUserExtraDataProcessor```, 详细可参考JavaDoc.
 > * 本接口可以使用```application/json```格式传递复杂数据, 使用该格式时, 上表中的参数作为json的一级属性传递
+>
+> 一段json格式的注册数据, 其中```userType```作为```EulerUserExtraDataProcessor```识别标识符
+> ```json
+> {
+> 	"mobile": "00000000000",
+> 	"password": "password",
+> 	"userType": "basic",
+> 	"gender": "MALE",
+> 	"address": "XXX"
+> }
+> ```
 
 ### 响应
 
