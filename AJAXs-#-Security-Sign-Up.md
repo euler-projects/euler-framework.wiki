@@ -24,11 +24,11 @@ POST signup
 > 一段json格式的注册数据, 其中```userType```作为```EulerUserExtraDataProcessor```识别标识符
 > ```json
 > {
-> 	"mobile": "00000000000",
-> 	"password": "password",
-> 	"userType": "basic",
-> 	"gender": "MALE",
-> 	"address": "XXX"
+>     "mobile": "00000000000",
+>     "password": "password",
+>     "userType": "basic",
+>     "gender": "MALE",
+>     "address": "XXX"
 > }
 > ```
 
